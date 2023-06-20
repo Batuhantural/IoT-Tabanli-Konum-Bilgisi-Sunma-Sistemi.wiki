@@ -76,7 +76,15 @@ Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı g
 
 Bu ayarlamalarla sistem hazır hale gelir.
 
+Buradan sonra MQTT protokolünün kullanılabilmesi için gerekli kütüphanenin yüklü olması gerekir. Bunun için paho.mqtt isimli kütüphaneyi yüklememiz gerekir. Terminal ekranına aşağıdaki komutu yapıştırıp paho mqtt'yi yükleyebiliriz.
 
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/4c5661b9-6dff-4f74-8b94-b1abada2e9ba)
+
+MQTT'nin koda dahil edilmesinden sonra ayarlanması gereken bazı özellikleri vardır. Bunlar MQTT1.py adlı dosyada gösterilmiştir. Burada önemli olan yayınlayacağımız mesajın ve dinleme yapacağımız kodun aynı MQTT Broker'a bağlı olması gerektiğidir. 
+
+MQTT bağlantısı kurulduktan sonra GPS sensöründen gelen bilgileri düzenlememiz gerekiyor. Gelen bu bilgiler NMEA 0183 standardına uyumlu olarak gelecektir.
+
+Bu projede gelen paketler(veriler) içerisinden GPGGA paketi kullanılmıştır. Burada kullanmakta olduğumuz paketin içindeki latitute ve longitute bilgilerini derece cinsine çeviriyoruz. Ardında bu bilgileri MQTT aracılığıyla yayınlıyoruz.
 
 
 
