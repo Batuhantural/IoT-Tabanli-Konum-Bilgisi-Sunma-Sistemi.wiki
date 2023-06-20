@@ -68,9 +68,9 @@ Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı g
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/fb025712-7d99-4802-9365-3d739bb5c3cf)
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/1d0eddd8-3019-4c18-ac49-651f14e05ff4)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/820ec794-ce65-4a28-ba41-4f04fce73a88)
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/db1684ed-c4bc-4343-a47b-5e883d7478d4)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0abfe92e-c511-41a5-aa4f-88523e46bfe1)
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b9002b30-ab12-4183-ae5c-9879954a3a98)
 
