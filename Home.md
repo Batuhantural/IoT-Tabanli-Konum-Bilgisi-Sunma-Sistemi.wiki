@@ -27,6 +27,13 @@ GY-GPS6MU2 GPS modülü, Arduino, Raspberry Pi ve diğer mikro kontrolörlerle k
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/e4107ee9-f2cd-43a1-8c1a-96a0d06e3e0e)
 
 
+**IoT Tabanlı Konum Bilgisi Sunma Sistemi Blok Diyagramı**
+
+***
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/f2105624-5761-4193-8ee2-c0deb44e1ef7)
+
+
+
 
 
 
