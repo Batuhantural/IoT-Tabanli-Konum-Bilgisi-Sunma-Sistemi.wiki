@@ -86,9 +86,20 @@ MQTT bağlantısı kurulduktan sonra GPS sensöründen gelen bilgileri düzenlem
 
 Bu projede gelen paketler(veriler) içerisinden GPGGA paketi kullanılmıştır. Burada kullanmakta olduğumuz paketin içindeki latitute ve longitute bilgilerini derece cinsine çeviriyoruz. Ardında bu bilgileri MQTT aracılığıyla yayınlıyoruz.
 
+Sistemin kurulmuş halinin videosu aşağıda gösterilmiştir.
 
 https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0a0f2255-a6e9-41d2-8392-9ff91ee80881
 
+**MQTT Protokolü**
+
+***
+MQTT (Message Queuing Telemetry Transport), hafif bir iletişim protokolüdür ve IoT (nesnelerin interneti) uygulamaları için tasarlanmıştır. MQTT, düşük bant genişliği, yüksek gecikme ve güvenilmez ağ bağlantılarına sahip cihazlar arasında güvenilir ve verimli mesajlaşma sağlar.
+
+MQTT, bir istemci-sunucu modeli üzerine kuruludur. İstemci, veri göndermek veya almak isteyen cihazı temsil ederken, sunucu, istemcilere gelen mesajları yönlendirir. MQTT protokolü, yayın/abonelik (publish/subscribe) modelini kullanır. Bu modelde, istemciler belirli konulara abone olur ve o konu üzerinde yayınlanan mesajları alırlar.
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/53c71ff3-5e44-4b48-bb14-52914bec3583)
+
+Abone olunduktan sonra protokol kullanılmaya başlanabilir.
 
 
 
