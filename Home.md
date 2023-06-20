@@ -66,7 +66,7 @@ Raspberry Pi 4 Model B'yi kullanmaya başlamak için aşağıdaki adımlar izlen
 
 Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı görüntülemek amacıyla PUTTY ve VNC Viewer programı kuruldu. Ayrıca bu programların kullanımı ve seri haberleşme yapılabilmesi için Raspberry Pi üzerinden gerekli ayarlamalar yapıldı.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/a646088f-c131-4cd6-a2c9-e51c5ff62f66)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/6d0ab3e4-b04a-4e1b-9527-f9f7da2a2e26)
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/eccf3f57-4116-46f3-a20f-53cce516ccc3)
 
