@@ -87,6 +87,8 @@ MQTT bağlantısı kurulduktan sonra GPS sensöründen gelen bilgileri düzenlem
 Bu projede gelen paketler(veriler) içerisinden GPGGA paketi kullanılmıştır. Burada kullanmakta olduğumuz paketin içindeki latitute ve longitute bilgilerini derece cinsine çeviriyoruz. Ardında bu bilgileri MQTT aracılığıyla yayınlıyoruz.
 
 
+https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0a0f2255-a6e9-41d2-8392-9ff91ee80881
+
 
 
 
