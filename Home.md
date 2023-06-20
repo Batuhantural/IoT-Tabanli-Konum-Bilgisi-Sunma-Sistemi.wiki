@@ -38,7 +38,7 @@ GY-GPS6MU2 GPS modülü, Arduino, Raspberry Pi ve diğer mikro kontrolörlerle k
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/1d2e9a19-d0ef-4411-b550-226c3bd5d34d)
 
-**Raspberry Pi 4 Model B Sistem Kurulumu**
+**Raspberry Pi 4 Model B' yi Kullanmaya Hazırlama**
 
 ***
 
@@ -97,7 +97,7 @@ MQTT (Message Queuing Telemetry Transport), hafif bir iletişim protokolüdür v
 
 MQTT, bir istemci-sunucu modeli üzerine kuruludur. İstemci, veri göndermek veya almak isteyen cihazı temsil ederken, sunucu, istemcilere gelen mesajları yönlendirir. MQTT protokolü, yayın/abonelik (publish/subscribe) modelini kullanır. Bu modelde, istemciler belirli konulara abone olur ve o konu üzerinde yayınlanan mesajları alırlar.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/53c71ff3-5e44-4b48-bb14-52914bec3583)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/f1905074-d528-4efb-978f-b21778f8f41b)
 
 Abone olunduktan sonra protokol kullanılmaya başlanabilir.
 
