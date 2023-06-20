@@ -66,13 +66,13 @@ Raspberry Pi 4 Model B'yi kullanmaya başlamak için aşağıdaki adımlar izlen
 
 Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı görüntülemek amacıyla PUTTY ve VNC Viewer programı kuruldu. Ayrıca bu programların kullanımı ve seri haberleşme yapılabilmesi için Raspberry Pi üzerinden gerekli ayarlamalar yapıldı.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b7b49694-956f-4dc0-a0ab-c0bc60186e28)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/a646088f-c131-4cd6-a2c9-e51c5ff62f66)
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/e40fa349-4936-4a25-8c89-384ccb7fc6d2)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/eccf3f57-4116-46f3-a20f-53cce516ccc3)
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/e47f549e-2a7a-4bbb-80de-a60bcbf87372)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/a6ca705c-27e7-43ad-ad26-36e0f8ce9221)
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b37713b1-4993-41ab-a021-753ab52e8b78)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b9002b30-ab12-4183-ae5c-9879954a3a98)
 
 Bu ayarlamalarla sistem hazır hale gelir.
 
