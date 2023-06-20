@@ -78,7 +78,7 @@ Bu ayarlamalarla sistem hazır hale gelir.
 
 Buradan sonra MQTT protokolünün kullanılabilmesi için gerekli kütüphanenin yüklü olması gerekir. Bunun için paho.mqtt isimli kütüphaneyi yüklememiz gerekir. Terminal ekranına aşağıdaki komutu yapıştırıp paho mqtt'yi yükleyebiliriz.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/84fac2f0-9e4e-4880-9353-30708db5ca43)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/3fb03e53-5e5c-41da-8ac2-63b7ef161510)
 
 MQTT'nin koda dahil edilmesinden sonra ayarlanması gereken bazı özellikleri vardır. Bunlar MQTT1.py adlı dosyada gösterilmiştir. Burada önemli olan yayınlayacağımız mesajın ve dinleme yapacağımız kodun aynı MQTT Broker'a bağlı olması gerektiğidir. 
 
