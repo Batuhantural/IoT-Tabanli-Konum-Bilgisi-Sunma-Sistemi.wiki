@@ -56,7 +56,25 @@ Raspberry Pi 4 Model B'yi kullanmaya başlamak için aşağıdaki adımlar izlen
 
 6. Raspberry Pi 4 Model B çalıştırılır ve bu şekilde Raspberry Pi 4 Model B'yi kullanmaya başlayabiliriz.
 
+**Sistem Kurulumu**
 
+***
+
+İlk olarak projede kullanılacak olan GPS sensörü ve Raspberry Pi 4 Model B bağlantıları yapıldı.
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/f2105624-5761-4193-8ee2-c0deb44e1ef7)
+
+Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı görüntülemek amacıyla PUTTY ve VNC Viewer programı kuruldu. Ayrıca bu programların kullanımı ve seri haberleşme yapılabilmesi için Raspberry Pi üzerinden gerekli ayarlamalar yapıldı.
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b7b49694-956f-4dc0-a0ab-c0bc60186e28)
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/e40fa349-4936-4a25-8c89-384ccb7fc6d2)
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/e47f549e-2a7a-4bbb-80de-a60bcbf87372)
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/b37713b1-4993-41ab-a021-753ab52e8b78)
+
+Bu ayarlamalarla sistem hazır hale gelir.
 
 
 
