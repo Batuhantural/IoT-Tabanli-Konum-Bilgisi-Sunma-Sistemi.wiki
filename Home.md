@@ -101,6 +101,8 @@ MQTT, bir istemci-sunucu modeli üzerine kuruludur. İstemci, veri göndermek ve
 
 Abone olunduktan sonra protokol kullanılmaya başlanabilir.
 
+Projeye ait kodlar code kısmında paylaşılmıştır.
+
 
 
 
