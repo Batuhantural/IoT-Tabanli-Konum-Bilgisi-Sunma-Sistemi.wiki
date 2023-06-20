@@ -90,6 +90,14 @@ Sistemin kurulmuş halinin videosu aşağıda gösterilmiştir.
 
 https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0a0f2255-a6e9-41d2-8392-9ff91ee80881
 
+Yayın yapmak için mqtt1.py ve dinleme yapmak için de dinle1.py kodları ayrı iki terminal de çalıştırılır.
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/fd1c5ee2-12b6-4389-ae69-929c7d3b3287)
+
+Mqtt1.py kodu ile mqtt protokolü üzerinden yayın yapılır ve dinle1.py kodu ile de protokol üzerinden dinleme yapılır ayrıca bu dinlenen enlem/boylam değerleri olacak.txt dosyasına yazdırılır.
+
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/d2d0730f-e48d-473d-a8bc-48e4c0825246)
+
 **MQTT Protokolü**
 
 ***
