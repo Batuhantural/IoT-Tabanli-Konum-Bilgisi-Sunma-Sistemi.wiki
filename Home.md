@@ -36,7 +36,7 @@ GY-GPS6MU2 GPS modülü, Arduino, Raspberry Pi ve diğer mikro kontrolörlerle k
 
 ***
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/1d2e9a19-d0ef-4411-b550-226c3bd5d34d)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0d110c95-cf86-4e45-8d0c-e8aa67b2c686)
 
 **Raspberry Pi 4 Model B' yi Kullanmaya Hazırlama**
 
@@ -64,6 +64,10 @@ Raspberry Pi 4 Model B'yi kullanmaya başlamak için aşağıdaki adımlar izlen
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/f2105624-5761-4193-8ee2-c0deb44e1ef7)
 
+Sistemin kurulmuş halinin videosu aşağıda gösterilmiştir.
+
+https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0a0f2255-a6e9-41d2-8392-9ff91ee80881
+
 Sonrasında Raspberry Pi 4 Model B' ye uzaktan bağlantı sağlamak ve ekranı görüntülemek amacıyla PUTTY ve VNC Viewer programı kuruldu. Ayrıca bu programların kullanımı ve seri haberleşme yapılabilmesi için Raspberry Pi üzerinden gerekli ayarlamalar yapıldı.
 
 ![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/fb025712-7d99-4802-9365-3d739bb5c3cf)
@@ -78,7 +82,7 @@ Bu ayarlamalarla sistem hazır hale gelir.
 
 Buradan sonra MQTT protokolünün kullanılabilmesi için gerekli kütüphanenin yüklü olması gerekir. Bunun için paho.mqtt isimli kütüphaneyi yüklememiz gerekir. Terminal ekranına aşağıdaki komutu yapıştırıp paho mqtt'yi yükleyebiliriz.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/3fb03e53-5e5c-41da-8ac2-63b7ef161510)
+![image](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/d3c0b18b-3af6-4a6b-9bc7-9d987c718eb2)
 
 MQTT'nin koda dahil edilmesinden sonra ayarlanması gereken bazı özellikleri vardır. Bunlar MQTT1.py adlı dosyada gösterilmiştir. Burada önemli olan yayınlayacağımız mesajın ve dinleme yapacağımız kodun aynı MQTT Broker'a bağlı olması gerektiğidir. 
 
@@ -86,17 +90,13 @@ MQTT bağlantısı kurulduktan sonra GPS sensöründen gelen bilgileri düzenlem
 
 Bu projede gelen paketler(veriler) içerisinden GPGGA paketi kullanılmıştır. Burada kullanmakta olduğumuz paketin içindeki latitute ve longitute bilgilerini derece cinsine çeviriyoruz. Ardında bu bilgileri MQTT aracılığıyla yayınlıyoruz.
 
-Sistemin kurulmuş halinin videosu aşağıda gösterilmiştir.
-
-https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/0a0f2255-a6e9-41d2-8392-9ff91ee80881
-
 Yayın yapmak için mqtt1.py ve dinleme yapmak için de dinle1.py kodları ayrı iki terminal de çalıştırılır.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/fd1c5ee2-12b6-4389-ae69-929c7d3b3287)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/a0c5c224-37ea-4d0d-847b-08c8942e680c)
 
 Mqtt1.py kodu ile mqtt protokolü üzerinden yayın yapılır ve dinle1.py kodu ile de protokol üzerinden dinleme yapılır ayrıca bu dinlenen enlem/boylam değerleri olacak.txt dosyasına yazdırılır.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/d2d0730f-e48d-473d-a8bc-48e4c0825246)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/d93e9c29-962f-438f-954e-ce1adf06a1ac)
 
 **MQTT Protokolü**
 
@@ -105,7 +105,7 @@ MQTT (Message Queuing Telemetry Transport), hafif bir iletişim protokolüdür v
 
 MQTT, bir istemci-sunucu modeli üzerine kuruludur. İstemci, veri göndermek veya almak isteyen cihazı temsil ederken, sunucu, istemcilere gelen mesajları yönlendirir. MQTT protokolü, yayın/abonelik (publish/subscribe) modelini kullanır. Bu modelde, istemciler belirli konulara abone olur ve o konu üzerinde yayınlanan mesajları alırlar.
 
-![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/f1905074-d528-4efb-978f-b21778f8f41b)
+![](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/28dc9709-f918-4609-8359-44edefbdea36)
 
 Abone olunduktan sonra protokol kullanılmaya başlanabilir.
 
