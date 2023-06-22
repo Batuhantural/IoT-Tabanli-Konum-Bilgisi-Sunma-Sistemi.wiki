@@ -2,7 +2,6 @@
 
 ***
 
-**Proje Özeti**
 IoT Tabanlı Konum Bilgisi Sunma Sistemi, denizlerde uzun süre bulunan gemilerin konumunu ve hareketini hassas bir şekilde takip etmek için geliştirilmiş projedir. Sistem, GPS modülünden alınan verilerin ayıklanarak enlem ve boylam şeklindeki konum bilgilerinin MQTT haberleşme protokolü kullanılarak, protokole üye olan abonelere konum bilgilerinin aktarımı ve bu bilgilerin bir dosyaya kaydedilmesi şeklinde açıklanabilir. Günümüzde teknoloji alanında yaşanan büyük gelişmeler ile denizlerde uzun süre bulunan gemilerin güvenlik ihtiyaçlarının daha da artmasına neden oldu. IoT tabanlı konum bilgisi sunma sistemi ile oluşan bu ihtiyacın karşılanması amaçlanmaktadır. Bu sistem gemilerin gerçek zamanlı olarak izlenebilmesini sağlar ve güvenlik açıklarının erken tespit edilmesine yardımcı olur. Bu sayede, gemilerin riskleri önceden tespit edilebilir ve gerektiğinde müdahale edilebilir.
 
 ***
@@ -84,7 +83,7 @@ Buradan sonra MQTT protokolünün kullanılabilmesi için gerekli kütüphanenin
 
 ![image](https://github.com/Batuhantural/IoT-Tabanli-Konum-Bilgisi-Sunma-Sistemi/assets/130915222/d3c0b18b-3af6-4a6b-9bc7-9d987c718eb2)
 
-MQTT'nin koda dahil edilmesinden sonra ayarlanması gereken bazı özellikleri vardır. Bunlar MQTT1.py adlı dosyada gösterilmiştir. Burada önemli olan yayınlayacağımız mesajın ve dinleme yapacağımız kodun aynı MQTT Broker'a bağlı olması gerektiğidir. 
+MQTT'nin koda dahil edilmesinden sonra ayarlanması gereken bazı özellikleri vardır. Bunlar mqtt1.py adlı dosyada gösterilmiştir. Burada önemli olan yayınlayacağımız mesajın ve dinleme yapacağımız kodun aynı MQTT Broker'a bağlı olması gerektiğidir. 
 
 MQTT bağlantısı kurulduktan sonra GPS sensöründen gelen bilgileri düzenlememiz gerekiyor. Gelen bu bilgiler NMEA 0183 standardına uyumlu olarak gelecektir.
 
@@ -109,7 +108,6 @@ MQTT, bir istemci-sunucu modeli üzerine kuruludur. İstemci, veri göndermek ve
 
 Abone olunduktan sonra protokol kullanılmaya başlanabilir.
 
-Projeye ait kodlar code kısmında paylaşılmıştır.
 
 
 
